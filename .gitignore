@@ -1,0 +1,16 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.streamlit/
+vectorstore/
+data/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
